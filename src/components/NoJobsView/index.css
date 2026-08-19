@@ -1,0 +1,223 @@
+.no-jobs-container {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 30px;
+  border: 1px solid rgba(148, 163, 184, 0.09);
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      rgba(108, 99, 255, 0.1),
+      transparent 32%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(20, 24, 38, 0.9),
+      rgba(9, 12, 20, 0.96)
+    );
+  text-align: center;
+}
+
+/* =========================
+   ORBITS
+========================= */
+
+.no-jobs-orbit {
+  position: absolute;
+  border: 1px solid rgba(108, 99, 255, 0.07);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.no-jobs-orbit-one {
+  width: 330px;
+  height: 330px;
+  top: 65px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.no-jobs-orbit-two {
+  width: 430px;
+  height: 430px;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-color: rgba(85, 214, 255, 0.04);
+}
+
+/* =========================
+   SEARCH ICON
+========================= */
+
+.no-jobs-icon-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 25px;
+}
+
+.no-jobs-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(108, 99, 255, 0.25);
+  border-radius: 22px;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(108, 99, 255, 0.13),
+      rgba(85, 214, 255, 0.05)
+    );
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.3),
+    0 0 35px rgba(108, 99, 255, 0.07);
+  color: #8278ff;
+  font-size: 28px;
+  animation: noJobsPulse 3s ease-in-out infinite;
+}
+
+.no-jobs-icon-dot {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 13px;
+  height: 13px;
+  border: 3px solid #0b0e17;
+  border-radius: 50%;
+  background: #55d6ff;
+  box-shadow: 0 0 12px rgba(85, 214, 255, 0.7);
+}
+
+@keyframes noJobsPulse {
+  0%,
+  100% {
+    transform: translateY(0);
+    box-shadow:
+      0 20px 45px rgba(0, 0, 0, 0.3),
+      0 0 35px rgba(108, 99, 255, 0.07);
+  }
+
+  50% {
+    transform: translateY(-5px);
+    box-shadow:
+      0 25px 50px rgba(0, 0, 0, 0.32),
+      0 0 45px rgba(108, 99, 255, 0.13);
+  }
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.no-jobs-content {
+  position: relative;
+  z-index: 2;
+  max-width: 430px;
+}
+
+.no-jobs-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  color: #6c63ff;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.no-jobs-kicker svg {
+  font-size: 10px;
+}
+
+.no-jobs-heading {
+  margin: 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.no-jobs-description {
+  max-width: 370px;
+  margin: 12px auto 0;
+  color: #727e94;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.no-jobs-status {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  left: 20px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #394357;
+  font-size: 6px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.no-jobs-status-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #55d6ff;
+  box-shadow: 0 0 8px rgba(85, 214, 255, 0.65);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 600px) {
+  .no-jobs-container {
+    min-height: 430px;
+    padding: 40px 20px;
+    border-radius: 16px;
+  }
+
+  .no-jobs-orbit-one {
+    width: 260px;
+    height: 260px;
+  }
+
+  .no-jobs-orbit-two {
+    width: 340px;
+    height: 340px;
+  }
+
+  .no-jobs-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 18px;
+    font-size: 24px;
+  }
+
+  .no-jobs-heading {
+    font-size: 21px;
+  }
+
+  .no-jobs-description {
+    font-size: 10px;
+  }
+
+  .no-jobs-status {
+    bottom: 14px;
+  }
+}

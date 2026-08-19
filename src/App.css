@@ -1,0 +1,60 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+:root {
+  --bg: #07090f;
+  --bg-soft: #0b0e17;
+  --surface: rgba(17, 21, 34, 0.88);
+  --surface-strong: #111625;
+  --surface-light: #171d2d;
+
+  --primary: #6c63ff;
+  --primary-strong: #8278ff;
+  --blue: #3ea7ff;
+  --cyan: #55d6ff;
+
+  --text: #f7f8ff;
+  --muted: #8f9ab2;
+  --muted-light: #c0c8d8;
+
+  --border: rgba(148, 163, 184, 0.14);
+  --border-bright: rgba(108, 99, 255, 0.4);
+
+  --danger: #ff4568;
+  --warning: #fbbf24;
+
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 14px 40px rgba(0, 0, 0, 0.24);
+
+  --radius: 20px;
+  --radius-sm: 14px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Roboto', sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a,
+label,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(108, 99, 255, 0.45);
+  color: #ffffff;
+}

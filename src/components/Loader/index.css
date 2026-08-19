@@ -1,0 +1,134 @@
+.loader-container {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 35px 20px;
+}
+
+.loader-orbit {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border: 1px solid rgba(108, 99, 255, 0.16);
+  border-radius: 50%;
+  animation: loaderOrbit 2.4s linear infinite;
+}
+
+.loader-orbit::before {
+  position: absolute;
+  inset: 7px;
+  content: '';
+  border: 1px dashed rgba(85, 214, 255, 0.12);
+  border-radius: 50%;
+}
+
+.loader-orbit-dot {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8278ff;
+  box-shadow:
+    0 0 10px rgba(130, 120, 255, 0.9),
+    0 0 20px rgba(108, 99, 255, 0.45);
+  transform: translateX(-50%);
+}
+
+.loader-core {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  border: 1px solid rgba(108, 99, 255, 0.2);
+  border-radius: 12px;
+  background: rgba(108, 99, 255, 0.07);
+  color: #55d6ff;
+  box-shadow:
+    0 0 25px rgba(108, 99, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.loader-core svg {
+  font-size: 18px;
+  animation: loaderSpin 1.2s linear infinite;
+}
+
+.loader-text {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #4e5a70;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.loader-status-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #55d6ff;
+  box-shadow: 0 0 8px rgba(85, 214, 255, 0.7);
+  animation: loaderPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes loaderOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loaderSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loaderPulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .loader-container {
+    min-height: 220px;
+  }
+
+  .loader-orbit {
+    width: 58px;
+    height: 58px;
+  }
+
+  .loader-core {
+    width: 34px;
+    height: 34px;
+  }
+
+  .loader-text {
+    font-size: 6px;
+  }
+}
